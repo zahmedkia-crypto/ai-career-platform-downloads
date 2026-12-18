@@ -1,2 +1,3 @@
-# ai-career-platform-downloads
-AI Career Platform Android APK downloads
+# AI Career Platform downloads
+
+APK SHA-256: 6cd5d6e39f3896783e1b8d63cb769f99019e1f3714fb81f1a7c8939a6b07388b
